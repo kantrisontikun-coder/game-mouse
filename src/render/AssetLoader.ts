@@ -46,11 +46,13 @@ export class AssetLoader {
     let loaded = 0;
     const total = MODEL_FILES.length;
 
+    const modelsRootUrl = `${import.meta.env.BASE_URL}assets/models/`;
+
     await Promise.all(
       MODEL_FILES.map(async (filename) => {
         try {
           const container = await SceneLoader.LoadAssetContainerAsync(
-            '/assets/models/',
+            modelsRootUrl,
             filename,
             scene
           );

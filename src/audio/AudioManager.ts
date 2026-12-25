@@ -17,22 +17,24 @@ type SoundKey =
   | 'trap_snap'
   | 'jam_clank';
 
+const AUDIO_BASE = `${import.meta.env.BASE_URL}assets/audio/`;
+
 const SOUND_FILES: Record<SoundKey, string> = {
-  squeak: '/assets/audio/squeak.mp3',
-  gunshot_boom: '/assets/audio/gunshot_boom.mp3',
-  gunshot_bass: '/assets/audio/gunshot_bass.mp3',
-  pop: '/assets/audio/pop.mp3',
-  equip: '/assets/audio/equip.mp3',
-  vinyl_scratch: '/assets/audio/vinyl_scratch.mp3',
-  fail_wah: '/assets/audio/fail_wah.mp3',
-  comedy_sting: '/assets/audio/comedy_sting.mp3',
-  broom_whoosh: '/assets/audio/broom_whoosh.mp3',
-  victory: '/assets/audio/victory.mp3',
-  chef_step_0: '/assets/audio/chef_step_0.ogg',
-  chef_step_1: '/assets/audio/chef_step_1.ogg',
-  chef_step_2: '/assets/audio/chef_step_2.ogg',
-  trap_snap: '/assets/audio/trap_snap.ogg',
-  jam_clank: '/assets/audio/jam_clank.ogg',
+  squeak: `${AUDIO_BASE}squeak.mp3`,
+  gunshot_boom: `${AUDIO_BASE}gunshot_boom.mp3`,
+  gunshot_bass: `${AUDIO_BASE}gunshot_bass.mp3`,
+  pop: `${AUDIO_BASE}pop.mp3`,
+  equip: `${AUDIO_BASE}equip.mp3`,
+  vinyl_scratch: `${AUDIO_BASE}vinyl_scratch.mp3`,
+  fail_wah: `${AUDIO_BASE}fail_wah.mp3`,
+  comedy_sting: `${AUDIO_BASE}comedy_sting.mp3`,
+  broom_whoosh: `${AUDIO_BASE}broom_whoosh.mp3`,
+  victory: `${AUDIO_BASE}victory.mp3`,
+  chef_step_0: `${AUDIO_BASE}chef_step_0.ogg`,
+  chef_step_1: `${AUDIO_BASE}chef_step_1.ogg`,
+  chef_step_2: `${AUDIO_BASE}chef_step_2.ogg`,
+  trap_snap: `${AUDIO_BASE}trap_snap.ogg`,
+  jam_clank: `${AUDIO_BASE}jam_clank.ogg`,
 };
 
 /**
